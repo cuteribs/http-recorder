@@ -1,0 +1,7 @@
+dist/
+captures/
+certs/
+*.har
+*.zip
+*.log
+.DS_Store
